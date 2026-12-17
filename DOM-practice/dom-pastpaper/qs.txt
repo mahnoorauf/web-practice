@@ -1,0 +1,6 @@
+Requirements
+
+Part A (3 marks): Remove the href attribute from the anchor element.
+
+Part B (7 marks): Replace the immediate parent element of 
+every non-empty text node with a div element, while preserving its text.
