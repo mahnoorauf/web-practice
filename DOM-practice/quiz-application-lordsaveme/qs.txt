@@ -1,0 +1,8 @@
+Create a quiz application that:
+1. Contains five questions.
+2. Displays one question at a time.
+3. Allows users to enter answers in a textarea.
+4. Has Previous and Next buttons for navigation.
+5. Preserves previously entered answers when navigating between questions.
+6. Displays a five-minute countdown timer.
+7. Has a Submit button that disables further changes and displays the number of attempted questions.
